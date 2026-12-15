@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "Retrieve, Refine, Verify: Inverse Airfoil Design for Small Drones Without CFD"
+type: software
+authors:
+  - alias: "Flotrpy"
+license: MIT
+repository-code: "https://github.com/Flotrpy/airfoil-diffusion"
+url: "https://zenodo.org/records/23851806"

@@ -11,7 +11,7 @@ import time
 import numpy as np
 
 import common
-from afd import data, evaluate, experiment, metrics, refine
+from afd import evaluate, experiment, metrics, refine
 from afd.diffusion import CondDDPM
 
 ap = argparse.ArgumentParser()
