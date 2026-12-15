@@ -74,6 +74,11 @@ python tests/test_pipeline.py        # wiring checks with a mock evaluator, ~10 
 python scripts/00_check_env.py       # confirms NeuralFoil works
 ```
 
+For development, `pip install -e ".[dev]"` installs the `afd` package with `pytest` and `ruff`.
+`pytest` runs 15 checks in a few seconds: shapes, diffusion maths, and the metrics and
+baselines against hand-checkable stand-ins for the solver (CI runs them on Python 3.10 and 3.12).
+To cite this work, use the preprint above or `CITATION.cff`.
+
 ## Scripts
 | Step | Script | What it does |
 |---|---|---|

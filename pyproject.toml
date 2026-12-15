@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airfoil-diffusion"
+version = "0.1.0"
+description = "Retrieve, refine, verify: inverse airfoil design for small drones without CFD (NumPy only)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-learn>=1.3", "neuralfoil"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/Flotrpy/airfoil-diffusion"
+Preprint = "https://zenodo.org/records/23851806"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["data", "models"]
+
+[tool.ruff.lint]
+# Real errors only: syntax, undefined names and unused imports. Style is left alone.
+select = ["E9", "F"]
